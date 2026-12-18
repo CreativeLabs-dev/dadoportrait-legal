@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DadoPortrait — Privacy Policy / Política de Privacidad</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #4f46e5;
+      --accent-soft: #eef2ff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 36px auto;
+      padding: 0 18px 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 36px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      color: var(--text);
+    }
+    .brand .sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .lang-nav button {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-nav button.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .section { display: none; }
+    .section.active { display: block; }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 0;
+      color: var(--accent);
+    }
+    h3 {
+      font-size: 1.02rem;
+      margin: 22px 0 6px;
+      color: var(--text);
+    }
+    p, li { color: #334155; font-size: 0.96rem; }
+    ul { padding-left: 20px; }
+    .pill {
+      display: inline-block;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-weight: 600;
+      font-size: 0.93rem;
+      margin: 8px 0 18px;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="brand">
+        <div>
+          <h1>DadoPortrait</h1>
+          <div class="sub">Privacy Policy · Política de Privacidad · Datenschutzerklärung · Confidentialité · Privacy</div>
+        </div>
+        <div class="lang-nav" role="tablist">
+          <button type="button" class="active" onclick="setLang('es', this)">Español</button>
+          <button type="button" onclick="setLang('en', this)">English</button>
+          <button type="button" onclick="setLang('de', this)">Deutsch</button>
+          <button type="button" onclick="setLang('fr', this)">Français</button>
+          <button type="button" onclick="setLang('it', this)">Italiano</button>
+        </div>
+      </div>
+
+      <!-- ESPAÑOL -->
+      <section id="lang-es" class="section active">
+        <h2>Política de Privacidad de DadoPortrait</h2>
+        <p><strong>Última actualización:</strong> diciembre de 2026 · <strong>Editor:</strong> Alejandro Bermudez</p>
+        <div class="pill">DadoPortrait procesa todas tus fotografías 100 % en local en tu PC y no recopila, almacena ni transmite datos personales.</div>
+
+        <h3>1. Tratamiento de fotografías e IA local</h3>
+        <p>Todas las imágenes que seleccionas o arrastras en DadoPortrait (incluyendo el editor de recorte/rotación, la generación de mosaicos de dados y la limpieza automática de fondo mediante el modelo local U²-Netp con ONNX Runtime) se procesan exclusivamente en la memoria local de tu equipo. Ninguna fotografía ni resultado exportado se sube a internet ni a servidores externos.</p>
+
+        <h3>2. Datos personales y telemetría</h3>
+        <p>DadoPortrait no requiere registro ni cuenta propia, no integra analítica de terceros, no muestra publicidad y no recopila ni transmite información personal identificable.</p>
+
+        <h3>3. Preferencias guardadas localmente</h3>
+        <p>La aplicación guarda únicamente tu preferencia de idioma en un archivo local de tu perfil de Windows (<code>%LOCALAPPDATA%\DadoPortrait\settings.json</code>). Puedes borrarlo en cualquier momento desinstalando la aplicación o eliminando dicha carpeta.</p>
+
+        <h3>4. Compras en la aplicación (Microsoft Store)</h3>
+        <p>La compra opcional del complemento permanente <strong>DadoPortrait Pro</strong> se gestiona íntegramente a través de Microsoft Store y los servicios de Windows (<code>Windows.Services.Store</code>). El editor no recibe ni tiene acceso a tus datos bancarios, tarjetas, dirección ni información personal de pago; la aplicación solo consulta a Windows si la licencia del complemento está activa. Consulta la <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Declaración de privacidad de Microsoft</a> para más información sobre compras en la Store.</p>
+
+        <h3>5. Contacto</h3>
+        <p>Si tienes cualquier duda sobre esta Política de Privacidad, puedes escribir a: <a href="mailto:creativelabs.dev@outlook.com">creativelabs.dev@outlook.com</a>.</p>
+      </section>
+
+      <!-- ENGLISH -->
+      <section id="lang-en" class="section">
+        <h2>DadoPortrait Privacy Policy</h2>
+        <p><strong>Last updated:</strong> December 2026 · <strong>Publisher:</strong> Alejandro Bermudez</p>
+        <div class="pill">DadoPortrait processes all your photos 100% locally on your PC and does not collect, store, or transmit personal data.</div>
+
+        <h3>1. Local photo processing &amp; offline AI</h3>
+        <p>All images you open or drop into DadoPortrait—including crop/rotate editing, dice mosaic generation, and optional AI background removal (running the local U²-Netp model via ONNX Runtime)—are processed exclusively on your own device. No photographs or exported files are ever uploaded to external servers.</p>
+
+        <h3>2. Personal data &amp; telemetry</h3>
+        <p>DadoPortrait requires no user account or sign-in, contains no third-party analytics or advertising SDKs, and does not collect or transmit personally identifiable information.</p>
+
+        <h3>3. Local preferences</h3>
+        <p>The app stores only your chosen interface language locally in your Windows user profile (<code>%LOCALAPPDATA%\DadoPortrait\settings.json</code>). You can delete this file at any time.</p>
+
+        <h3>4. In-app purchases (Microsoft Store)</h3>
+        <p>The optional one-time purchase of <strong>DadoPortrait Pro</strong> is handled entirely by Microsoft Store and Windows (<code>Windows.Services.Store</code>). The publisher never receives your payment details, billing address, or personal account data; the app only checks with Windows whether the add-on license is active. Please refer to the <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a> for details on Store purchases.</p>
+
+        <h3>5. Contact</h3>
+        <p>For any privacy questions, please contact: <a href="mailto:creativelabs.dev@outlook.com">creativelabs.dev@outlook.com</a>.</p>
+      </section>
+
+      <!-- DEUTSCH -->
+      <section id="lang-de" class="section">
+        <h2>Datenschutzerklärung für DadoPortrait</h2>
+        <p><strong>Stand:</strong> Dezember 2026 · <strong>Herausgeber:</strong> Alejandro Bermudez</p>
+        <div class="pill">DadoPortrait verarbeitet alle Fotos zu 100 % lokal auf Ihrem PC und erhebt, speichert oder überträgt keine personenbezogenen Daten.</div>
+
+        <h3>1. Lokale Bildverarbeitung &amp; Offline-KI</h3>
+        <p>Alle Fotos, die Sie in DadoPortrait öffnen (einschließlich Zuschneiden/Drehen, Würfelmosaik-Berechnung und optionaler KI-Hintergrundentfernung mit lokalem U²-Netp-Modell über ONNX Runtime), werden ausschließlich lokal auf Ihrem Gerät verarbeitet. Es werden keine Bilder an externe Server hochgeladen.</p>
+
+        <h3>2. Personenbezogene Daten &amp; Telemetrie</h3>
+        <p>DadoPortrait erfordert kein Benutzerkonto, enthält keine Werbung oder Analyse-SDKs Dritter und überträgt keinerlei personenbezogene Daten.</p>
+
+        <h3>3. Lokale Einstellungen</h3>
+        <p>Die App speichert lokal in Ihrem Windows-Benutzerprofil lediglich die gewählte Sprache (<code>%LOCALAPPDATA%\DadoPortrait\settings.json</code>).</p>
+
+        <h3>4. In-App-Käufe (Microsoft Store)</h3>
+        <p>Der optionale Einmalkauf von <strong>DadoPortrait Pro</strong> wird vollständig über den Microsoft Store abgewickelt. Der Herausgeber erhält keinen Zugriff auf Ihre Zahlungs- oder Kontodaten; die App prüft über Windows lediglich, ob die Lizenz aktiv ist. Weitere Informationen finden Sie in der <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft-Datenschutzerklärung</a>.</p>
+
+        <h3>5. Kontakt</h3>
+        <p>Bei Fragen zum Datenschutz wenden Sie sich bitte an: <a href="mailto:creativelabs.dev@outlook.com">creativelabs.dev@outlook.com</a>.</p>
+      </section>
+
+      <!-- FRANÇAIS -->
+      <section id="lang-fr" class="section">
+        <h2>Politique de confidentialité de DadoPortrait</h2>
+        <p><strong>Dernière mise à jour :</strong> décembre 2026 · <strong>Éditeur :</strong> Alejandro Bermudez</p>
+        <div class="pill">DadoPortrait traite toutes vos photos 100 % localement sur votre PC et ne collecte, ne stocke ni ne transmet aucune donnée personnelle.</div>
+
+        <h3>1. Traitement local des photos et IA hors ligne</h3>
+        <p>Toutes les images ouvertes dans DadoPortrait (recadrage/rotation, génération de mosaïques en dés et suppression d'arrière-plan par IA locale U²-Netp via ONNX Runtime) sont traitées exclusivement sur votre ordinateur. Aucune image n'est envoyée vers des serveurs externes.</p>
+
+        <h3>2. Données personnelles et télémétrie</h3>
+        <p>DadoPortrait ne nécessite aucun compte, n'inclut aucune publicité ni outil d'analyse tiers et ne collecte aucune information personnelle identifiable.</p>
+
+        <h3>3. Préférences locales</h3>
+        <p>L'application enregistre uniquement votre langue d'interface localement dans votre profil Windows (<code>%LOCALAPPDATA%\DadoPortrait\settings.json</code>).</p>
+
+        <h3>4. Achats intégrés (Microsoft Store)</h3>
+        <p>L'achat unique optionnel de <strong>DadoPortrait Pro</strong> est géré intégralement par Microsoft Store et Windows. L'éditeur n'accède jamais à vos coordonnées bancaires ou personnelles ; l'application vérifie simplement auprès de Windows si la licence est active. Consultez la <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Déclaration de confidentialité Microsoft</a>.</p>
+
+        <h3>5. Contact</h3>
+        <p>Pour toute question relative à la confidentialité : <a href="mailto:creativelabs.dev@outlook.com">creativelabs.dev@outlook.com</a>.</p>
+      </section>
+
+      <!-- ITALIANO -->
+      <section id="lang-it" class="section">
+        <h2>Informativa sulla privacy di DadoPortrait</h2>
+        <p><strong>Ultimo aggiornamento:</strong> dicembre 2026 · <strong>Editore:</strong> Alejandro Bermudez</p>
+        <div class="pill">DadoPortrait elabora tutte le tue foto al 100% in locale sul tuo PC e non raccoglie, archivia né trasmette dati personali.</div>
+
+        <h3>1. Elaborazione locale delle foto e IA offline</h3>
+        <p>Tutte le immagini aperte in DadoPortrait (inclusi ritaglio/rotazione, generazione di mosaici con dadi e rimozione dello sfondo con IA locale U²-Netp tramite ONNX Runtime) vengono elaborate esclusivamente sul tuo dispositivo. Nessuna immagine viene mai caricata su server esterni.</p>
+
+        <h3>2. Dati personali e telemetria</h3>
+        <p>DadoPortrait non richiede registrazione o account, non contiene pubblicità né strumenti di tracciamento di terze parti e non raccoglie dati personali identificabili.</p>
+
+        <h3>3. Preferenze locali</h3>
+        <p>L'app salva localmente nel profilo utente di Windows solo la lingua scelta (<code>%LOCALAPPDATA%\DadoPortrait\settings.json</code>).</p>
+
+        <h3>4. Acquisti in-app (Microsoft Store)</h3>
+        <p>L'acquisto unico opzionale di <strong>DadoPortrait Pro</strong> è gestito interamente da Microsoft Store e Windows. L'editore non riceve né ha accesso ai tuoi dati di pagamento o personali; l'app verifica soltanto tramite Windows se la licenza è attiva. Consulta l'<a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Informativa sulla privacy di Microsoft</a>.</p>
+
+        <h3>5. Contatti</h3>
+        <p>Per qualsiasi domanda sulla privacy: <a href="mailto:creativelabs.dev@outlook.com">creativelabs.dev@outlook.com</a>.</p>
+      </section>
+
+      <footer>
+        © 2026 Alejandro Bermudez · DadoPortrait · <a href="mailto:creativelabs.dev@outlook.com">creativelabs.dev@outlook.com</a>
+      </footer>
+    </div>
+  </div>
+  <script>
+    function setLang(code, btn) {
+      var sections = document.querySelectorAll('.section');
+      for (var i = 0; i < sections.length; i++) sections[i].classList.remove('active');
+      var el = document.getElementById('lang-' + code);
+      if (el) el.classList.add('active');
+      var btns = document.querySelectorAll('.lang-nav button');
+      for (var j = 0; j < btns.length; j++) btns[j].classList.remove('active');
+      if (btn) btn.classList.add('active');
+      document.documentElement.lang = code;
+    }
+    (function () {
+      var nav = (navigator.language || 'es').slice(0, 2).toLowerCase();
+      var supported = ['es', 'en', 'de', 'fr', 'it'];
+      var idx = supported.indexOf(nav);
+      if (idx >= 0) {
+        var btns = document.querySelectorAll('.lang-nav button');
+        setLang(nav, btns[idx]);
+      }
+    })();
+  </script>
+</body>
+</html>
